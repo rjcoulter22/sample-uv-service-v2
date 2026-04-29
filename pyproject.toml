@@ -12,6 +12,8 @@ dependencies = [
     "alembic==1.13.1",
     "redis==5.0.4",
     "structlog==24.1.0",
+    "numpy==1.26.4",
+    "pandas==2.2.2",
     # unpinned / ranged — should be filtered out
     "boto3>=1.26.0",
     "click~=8.1",
